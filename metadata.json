@@ -1,0 +1,6 @@
+{
+  "name": "LUK - Billetera Digital ",
+  "description": "Tu primera billetera digital y guía divertida para convertirte en un genio financiero. Aprende jugando a ahorrar, ganar recompensas y controlar tus gastos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
